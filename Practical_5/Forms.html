@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+    <form action="/summit-form" method="post">
+        <h2>Hostel Room Maintainese Request Form</h2>
+
+        <label for="fullname">Full Name</label>
+        <input type="text" id="fullname" name="fullname" required><br><br>
+        <label for="student id">Student ID:</label>
+        <input type="number"id="student id"name="student id"required><br><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email"required><br><br>
+        <label for="phone number">Phone Number:</label>
+        <input type="phone number" id="phone number" name="phone number"required><br><br>
+
+        <h3>Room Information</h3>
+
+        <label for="room">Room:</label>
+        <select id="room" name="room">
+            <option value="rka">RKA</option>
+            <option value="rkb">RKB</option>
+            <option value="nk">NK</option>
+            <option value="hb">HB</option>
+        </select><br><br>
+        <label for="room number">Room Number</label>
+        <input type="number" id="room number"name="room number"required><br><br>
+        <label for="floor number">Floor Number</label>
+        <input type="number" id="floor number" name="floor number"required><br><br>
+
+        <h5>Issue Dtails</h5>
+
+        <label for="issue">Types of Issue</label>
+        <select id="issue" name="issue">
+            <option value="electrical">Electrical</option>
+            <option value="plumbing">Plumbing</option>
+            <option value="furniture">Furniture</option>
+            <option value="infrastructure">Infrustructure</option>
+            <option value="cleaning">Cleaning</option>
+            <option value="other">Other</option>
+        </select>
+        <p>Issue Priority/Urgency</p>
+        <input type="radio" id="Emergency(immediate action required)" name="issue priority/Urgency" value="Emergency(immediate action required)">
+        <label for="emergency">Emergency(immediate action required)</label><br>
+        <input type="radio" id="high(within 24 hours)" name="issue" value="high(within 24 hours)">
+        <label for="high">High(within 24 Hours)</label><br>
+        <input type="radio" id="medium" name="issue" value="medium">
+        <label for="medium">Medium(within 3 Days)</label><br>
+        <input type="radio" id="low" name="issue" value="low">
+        <label for="low">Low(within a Week)</label><br>
+
+        <label for="issue description">Issue Description</label><br>
+        <textarea name="issue description" id="issue description" rows="5" cols="60"></textarea><br><br>
+
+        
+
+    </form>
+</html>
